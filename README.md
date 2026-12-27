@@ -13,7 +13,7 @@ How often drug companies finish their Phase 2 and Phase 3 trials when they plann
 <!-- counts:start -->
 **Of 5,753 Phase 2 and 3 trials that companies planned in November 2022 to finish by Nov 2026, 23% finished on time, 46% ran late, 20% stopped early, and for 11% the record is no longer updated.**
 
-Registry last read on December 27, 2026. The file by company holds the 614 companies that run three or more such trials now or had planned at least five: 3,596 of these plans. Smaller companies count in the total and in the kinds of disease.
+Registry last read on December 27, 2026. The file by company holds the 612 companies that run three or more such trials now or had planned at least five: 3,596 of these plans. Smaller companies count in the total and in the kinds of disease.
 
 ### By kind of disease
 
@@ -102,7 +102,7 @@ The plan of 2022 was often not a trial's first, so the delay since its start can
 
 ## Cite it
 
-NewScience (2026). Clinical trial delays: how often 614 drug companies finish Phase 2 and 3 trials on time. Zenodo. https://doi.org/10.5281/zenodo.25686111 (the counts of 27 December 2026; this repository is updated every week).
+NewScience (2026). Clinical trial delays: how often drug companies finish Phase 2 and 3 trials on time. Zenodo. https://doi.org/10.5281/zenodo.25686532 (the counts of 27 December 2026; this repository is updated every week).
 
 ## Use it
 
