@@ -8,6 +8,7 @@ How often drug companies finish their Phase 2 and Phase 3 trials when they plann
 - **On the web:** [newscience.ac/trial-delays](https://newscience.ac/trial-delays), with a page for each company and the dates of the trials it runs now
 - **Your own companies:** [paste your tickers](https://newscience.ac/biotech-watchlist) and see which of their trials run late and what comes next, free and without an account
 - **AI assistants:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/trial-delays`
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 
 ## The counts
 
