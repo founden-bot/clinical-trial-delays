@@ -6,6 +6,7 @@ How often drug companies finish their Phase 2 and Phase 3 trials when they plann
 - **By kind of disease:** [`data/by-disease.csv`](data/by-disease.csv), or live at `https://newscience.ac/api/v1/trial-delays?by=disease&format=csv`
 - **One company, drug or trial:** `https://newscience.ac/api/v1/trial-delays?q=PFE`
 - **On the web:** [newscience.ac/trial-delays](https://newscience.ac/trial-delays), with a page for each company and the dates of the trials it runs now
+- **Your own companies:** [paste your tickers](https://newscience.ac/biotech-watchlist) and see which of their trials run late and what comes next, free and without an account
 - **AI assistants:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/trial-delays`
 
 ## The counts
