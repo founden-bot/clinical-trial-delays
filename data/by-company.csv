@@ -159,7 +159,7 @@ Summit Therapeutics,SMMT,7,0,0,0,0,0,,,,https://newscience.ac/trial-delays/summi
 SUNHO（China）BioPharmaceutical,,7,4,0,0,0,4,,,13,https://newscience.ac/trial-delays/sunho-china-biopharmaceutical
 Swedish Orphan Biovitrum,,7,3,1,2,0,0,,10,27,https://newscience.ac/trial-delays/swedish-orphan-biovitrum
 Telix Pharmaceuticals (Innovations),,7,2,1,0,1,0,,1,20,https://newscience.ac/trial-delays/telix-pharmaceuticals-innovations
-TG Therapeutics,,7,5,1,1,3,0,,-0.6,22,https://newscience.ac/trial-delays/tg-therapeutics
+TG Therapeutics,TGTX,7,5,1,1,3,0,,-0.6,22,https://newscience.ac/trial-delays/tg-therapeutics
 The United Bio-Technology (Hengqin),,7,0,0,0,0,0,,,,https://newscience.ac/trial-delays/the-united-bio-technology-hengqin
 TYK Medicines,,7,2,1,1,0,0,,-3.3,20,https://newscience.ac/trial-delays/tyk-medicines
 United Therapeutics,UTHR,7,7,1,4,2,0,,27,32,https://newscience.ac/trial-delays/united-therapeutics
@@ -197,7 +197,7 @@ NewAmsterdam Pharma,NAMS,6,4,1,3,0,0,,3.2,25,https://newscience.ac/trial-delays/
 OncoC4,,6,2,0,2,0,0,,11.5,13,https://newscience.ac/trial-delays/oncoc4
 Oruka Therapeutics,ORKA,6,0,0,0,0,0,,,,https://newscience.ac/trial-delays/oruka-therapeutics
 Pharmazz,,6,5,1,4,0,0,,36,20,https://newscience.ac/trial-delays/pharmazz
-Replimune,REPL,6,2,0,2,0,0,,36,13,https://newscience.ac/trial-delays/replimune
+Replimune,,6,2,0,2,0,0,,36,13,https://newscience.ac/trial-delays/replimune
 Rhythm Pharmaceuticals,RYTM,6,5,1,4,0,0,,10.6,33,https://newscience.ac/trial-delays/rhythm-pharmaceuticals
 Shanghai Runshi Pharmaceutical Technology,,6,1,0,0,0,1,,,13,https://newscience.ac/trial-delays/shanghai-runshi-pharmaceutical-technology
 Shanghai Vitalgen BioPharma,,6,1,0,0,0,1,,,23,https://newscience.ac/trial-delays/shanghai-vitalgen-biopharma
@@ -413,7 +413,7 @@ Celcuity,CELC,3,1,0,1,0,0,,21,26,https://newscience.ac/trial-delays/celcuity
 CellCentric,,3,2,0,2,0,0,,15.2,13,https://newscience.ac/trial-delays/cellcentric
 Cellcolabs Clinical,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/cellcolabs-clinical
 Centessa Pharmaceuticals (UK),,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/centessa-pharmaceuticals-uk
-CG Oncology,,3,2,1,1,0,0,,-3.8,20,https://newscience.ac/trial-delays/cg-oncology
+CG Oncology,CGON,3,2,1,1,0,0,,-3.8,20,https://newscience.ac/trial-delays/cg-oncology
 Chengdu Kangnuoxing Biopharma,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/chengdu-kangnuoxing-biopharma
 Clarent Biopharma,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/clarent-biopharma
 Clarity Pharmaceuticals,,3,4,0,4,0,0,,3.3,13,https://newscience.ac/trial-delays/clarity-pharmaceuticals
@@ -443,7 +443,7 @@ Enveda Therapeutics,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/enveda-th
 Evergreen Therapeutics,,3,4,0,3,1,0,,45,23,https://newscience.ac/trial-delays/evergreen-therapeutics
 Excyte Biopharma,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/excyte-biopharma
 Forma Therapeutics,,3,4,0,3,1,0,,5.2,20,https://newscience.ac/trial-delays/forma-therapeutics
-Forward Pharmaceuticals,FWDI,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/forward-pharmaceuticals
+Forward Pharmaceuticals,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/forward-pharmaceuticals
 Frontera Therapeutics,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/frontera-therapeutics
 Fujian Haixi Pharmaceuticals,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/fujian-haixi-pharmaceuticals
 Fusion Pharmaceuticals,,3,1,0,0,1,0,,,13,https://newscience.ac/trial-delays/fusion-pharmaceuticals
@@ -485,7 +485,7 @@ Klus Pharma,,3,1,0,1,0,0,,12,13,https://newscience.ac/trial-delays/klus-pharma
 Kymera Therapeutics,KYMR,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/kymera-therapeutics
 Laboratorios Sophia S.A de C.V,,3,1,0,1,0,0,,19.6,28,https://newscience.ac/trial-delays/laboratorios-sophia-s-a-de-c-v
 Lantheus Medical Imaging,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/lantheus-medical-imaging
-LB Pharmaceuticals,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/lb-pharmaceuticals
+LB Pharmaceuticals,LBRX,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/lb-pharmaceuticals
 Leadingtac Pharmaceutical (Shaoxing),,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/leadingtac-pharmaceutical-shaoxing
 Longbio Pharma (Suzhou),,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/longbio-pharma-suzhou
 Longboard Pharmaceuticals,,3,1,1,0,0,0,,0.5,17,https://newscience.ac/trial-delays/longboard-pharmaceuticals
@@ -554,7 +554,7 @@ Shenzhen Ionova Life Sciences,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays
 Shenzhen Wingor Biotechnology,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/shenzhen-wingor-biotechnology
 Shin Poong Pharmaceutical,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/shin-poong-pharmaceutical
 Skyhawk Therapeutics,,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/skyhawk-therapeutics
-Sound Pharmaceuticals,SOGP,3,1,0,1,0,0,,1.6,25,https://newscience.ac/trial-delays/sound-pharmaceuticals
+Sound Pharmaceuticals,,3,1,0,1,0,0,,1.6,25,https://newscience.ac/trial-delays/sound-pharmaceuticals
 SpyGlass Pharma,SGP,3,0,0,0,0,0,,,,https://newscience.ac/trial-delays/spyglass-pharma
 Suven Life Sciences,,3,2,0,2,0,0,,1.2,21,https://newscience.ac/trial-delays/suven-life-sciences
 Suzhou Alphamab,,3,1,0,1,0,0,,6.6,23,https://newscience.ac/trial-delays/suzhou-alphamab
