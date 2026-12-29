@@ -2,6 +2,7 @@
 
 How often drug companies finish their Phase 2 and Phase 3 trials when they planned to. Counted by company and by kind of disease, from the official US trial registry. Open data as CSV.
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - **By company:** [`data/by-company.csv`](data/by-company.csv), or live at `https://newscience.ac/api/v1/trial-delays?by=company&format=csv`
 - **By kind of disease:** [`data/by-disease.csv`](data/by-disease.csv), or live at `https://newscience.ac/api/v1/trial-delays?by=disease&format=csv`
 - **One company, drug or trial:** `https://newscience.ac/api/v1/trial-delays?q=PFE`
